@@ -1,0 +1,52 @@
+name: habit_tracker_pro
+description: A production-ready Habit Tracker mobile app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+
+  # Navigation
+  go_router: ^12.1.1
+
+  # Local Storage
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  shared_preferences: ^2.2.2
+
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.6
+
+  # UI & Design
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  lottie: ^3.3.3
+  fl_chart: ^0.65.0 # For analytics
+  intl: ^0.18.1 # For date formatting
+
+  # Utils
+  uuid: ^4.2.2
+  get_it: ^7.6.4 # Dependency Injection
+  equatable: ^2.0.5 # Value equality
+  fpdart: ^1.1.0 # Functional programming / Error handling
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/animations/
+    - assets/icons/
+    - assets/images/
